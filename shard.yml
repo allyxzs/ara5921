@@ -1,0 +1,10 @@
+name: ara5921
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Farm Animals Organizer — Record of births, weight and herd vaccination (ARA 5921, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5921:
+    main: src/main.cr
